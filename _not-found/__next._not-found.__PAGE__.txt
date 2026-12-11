@@ -1,0 +1,26 @@
+2:"$Sreact.fragment"
+3:"/handson-detailing-preview/_next/static/chunks/2anp0dh8gck29.js"
+4:"/handson-detailing-preview/_next/static/chunks/2qtc2pv534o4z.js"
+5:I[69597,["$3","$4"],"default"]
+6:I[63873,["$3","$4"],"default"]
+b:I[9382,["$3","$4"],""]
+c:I[53770,["$3","$4"],"OutletBoundary"]
+d:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[53770,["$3","$4"],"$10"]
+12:"MetadataBoundary"
+13:I[53770,["$3","$4"],"$12"]
+14:I[78471,["$3","$4"],"IconMark"]
+8:X
+8:C
+9:X
+a:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$2","c",{"children":[["$","section",null,{"className":"bg-paper","children":["$","div",null,{"className":"container-x max-w-2xl py-20 md:py-28","children":[["$","p",null,{"className":"kicker mb-4 ","children":[["$","span",null,{"className":"kicker-tick"}],"404"]}],["$","h1",null,{"className":"text-[clamp(34px,4.4vw,56px)]","children":"That page isn't on the schedule."}],["$","p",null,{"className":"mt-5 text-lg text-slate","children":["The link may be old. Head back to the homepage, or call ","(321) 402-9928"," and we will point you to the right place."]}],["$","div",null,{"className":"mt-7 flex flex-col gap-3 sm:flex-row","children":[["$","$Lb",null,{"href":"/","className":"btn btn-primary","children":"Back to the homepage"}],["$","a",null,{"href":"tel:+13214029928","className":"btn btn-outline","children":["Call ","(321) 402-9928"]}]]}]]}]}],null,["$","$Lc",null,{"children":["$","$d",null,{"name":"Next.MetadataOutlet","children":"$@e"}]}]]}],"p":"$@f","v":null,"s":"$9"}}]]
+1:[["children",{"s":"/_not-found","h":64,"d":{"r":["$","$2","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@7","v":"$8","s":"$9"},"c":"$Qa"}]]
+0:{"t":{"t":{"s":"","h":16,"c":"$Q1"},"h":{"r":["$","$2","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L11",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0f1012"}]]}],["$","$L13",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$d",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Hands On Detailing · Longwood, FL"}],["$","meta","1",{"name":"description","content":"Ceramic coating from $999, LLumar paint protection film, ceramic window tint and paint correction at a climate-controlled studio in Longwood, FL. Call or text (321) 402-9928."}],["$","meta","2",{"name":"application-name","content":"Hands On Detailing"}],["$","meta","3",{"name":"robots","content":"index, follow, max-image-preview:large"}],["$","meta","4",{"property":"og:title","content":"Hands On Detailing · Longwood, FL"}],["$","meta","5",{"property":"og:description","content":"Ceramic coating from $999, LLumar paint protection film, ceramic window tint and paint correction at a climate-controlled studio in Longwood, FL. Call or text (321) 402-9928."}],["$","meta","6",{"property":"og:site_name","content":"Hands On Detailing"}],["$","meta","7",{"property":"og:locale","content":"en_US"}],["$","meta","8",{"property":"og:type","content":"website"}],["$","meta","9",{"name":"twitter:card","content":"summary"}],["$","meta","10",{"name":"twitter:title","content":"Hands On Detailing · Longwood, FL"}],["$","meta","11",{"name":"twitter:description","content":"Ceramic coating from $999, LLumar paint protection film, ceramic window tint and paint correction at a climate-controlled studio in Longwood, FL. Call or text (321) 402-9928."}],["$","link","12",{"rel":"icon","href":"/handson-detailing-preview/brand/handson-icon.png"}],["$","$L14","13",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@15","v":null,"s":"$9"}},"u":"$@16","b":"UVX9YCEyFiK9iUCMaCAZd"}
+e:null
+16:true
+9:300
+9:C
+7:"$undefined"
+15:"$undefined"
+f:"$undefined"
